@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "items": [
   {
    "doi": "10.64898/2026.11.14.766627",
@@ -706,7 +706,7 @@
    "year": 2019,
    "date": "2019-09-01",
    "published_as": [],
-   "oa_url": "http://www.cell.com/article/S0960982219310358/pdf",
+   "oa_url": "https://www.cell.com/article/S0960982219310358/pdf",
    "oa_pdf": true,
    "section": "Reviews",
    "pmid": "31550479"
@@ -806,7 +806,7 @@
    "year": 2016,
    "date": "2016-08-01",
    "published_as": [],
-   "oa_url": "http://www.cell.com/article/S089662731630469X/pdf",
+   "oa_url": "https://www.cell.com/article/S089662731630469X/pdf",
    "oa_pdf": true,
    "section": "Commentary",
    "pmid": "27537481"
@@ -896,7 +896,7 @@
    "year": 2016,
    "date": "2016-03-01",
    "published_as": [],
-   "oa_url": "http://www.cell.com/article/S1364661316000218/pdf",
+   "oa_url": "https://www.cell.com/article/S1364661316000218/pdf",
    "oa_pdf": true,
    "section": "Commentary",
    "pmid": "26830730"
@@ -926,7 +926,7 @@
    "year": 2015,
    "date": "2015-06-01",
    "published_as": [],
-   "oa_url": "http://www.cell.com/article/S0092867415006947/pdf",
+   "oa_url": "https://www.cell.com/article/S0092867415006947/pdf",
    "oa_pdf": true,
    "section": "Commentary",
    "pmid": "26091032"
