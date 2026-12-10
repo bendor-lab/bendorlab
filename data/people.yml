@@ -38,6 +38,18 @@ members:
     role: PhD student
     photo: /static/images/people/alexandra-narin.webp
     link: ""
+  - name: Dorsa Shirazi
+    role: MSc student
+    photo: ""
+    link: ""
+  - name: Berk Balkis
+    role: MSc student
+    photo: ""
+    link: ""
+  - name: Willow Ritter
+    role: MSc student
+    photo: ""
+    link: ""
   - name: Yutong Liu
     role: Undergraduate researcher
     photo: ""
@@ -62,6 +74,7 @@ alumni:
   - {name: Margot Tirole, years: 2017–2021, now: Postdoc at NIH, group: PhD students}
   - {name: Marta Huelin, years: 2016–2021, now: "Data scientist, Green Energy Options", group: PhD students}
   - {name: Soraya Dunn, years: 2014–2018, now: Postdoc at UCLA, group: PhD students}
+  - {name: Louis Biette, years: "", now: "", group: "MSc, MRes and visiting students"}
   - {name: Fiona Yang, years: "", now: "", group: "MSc, MRes and visiting students"}
   - {name: Oliver Millar, years: "", now: "", group: "MSc, MRes and visiting students"}
   - {name: Abbi Major, years: "", now: "", group: "MSc, MRes and visiting students"}
