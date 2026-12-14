@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
   {
    "doi": "10.64898/2026.11.14.766627",
@@ -61,8 +61,8 @@
    "year": 2026,
    "date": "2026-06-28",
    "published_as": [],
-   "oa_url": "https://doi.org/10.64898/2026.06.26.734797",
-   "oa_pdf": false,
+   "oa_url": "https://www.researchsquare.com/article/rs-10384662/latest.pdf",
+   "oa_pdf": true,
    "section": "Preprints",
    "pmid": ""
   },
@@ -1286,8 +1286,8 @@
    "year": 2008,
    "date": "2008-06-01",
    "published_as": [],
-   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2751884/",
-   "oa_pdf": false,
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2751884/pdf/nihms56034.pdf",
+   "oa_pdf": true,
    "section": "Peer-reviewed articles",
    "pmid": ""
   },
